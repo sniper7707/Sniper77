@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>موقع شحن متابعين</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@700&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Cairo', sans-serif;
+      background: linear-gradient(270deg, #ff00cc, #3333ff, #00ffcc);
+      background-size: 600% 600%;
+      animation: gradientBG 10s ease infinite;
+      color: white;
+      text-align: center;
+    }
+
+    @keyframes gradientBG {
+      0% {background-position:0% 50%;}
+      50% {background-position:100% 50%;}
+      100% {background-position:0% 50%;}
+    }
+
+    header {
+      padding: 20px;
+      font-size: 2em;
+      animation: fadeInDown 1s ease-out;
+    }
+
+    @keyframes fadeInDown {
+      from {opacity: 0; transform: translateY(-20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    .icons {
+      margin: 20px 0;
+    }
+
+    .icons a {
+      margin: 0 10px;
+      font-size: 2em;
+      color: white;
+      text-decoration: none;
+      transition: transform 0.3s;
+    }
+
+    .icons a:hover {
+      transform: scale(1.2);
+    }
+
+    .card {
+      background: rgba(0,0,0,0.4);
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 15px;
+      width: 80%;
+      max-width: 400px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    input, button {
+      padding: 10px;
+      width: 90%;
+      margin: 5px 0;
+      border-radius: 10px;
+      border: none;
+      font-size: 1em;
+    }
+
+    button {
+      background: #ff00cc;
+      color: white;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #cc00aa;
+    }
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header>🚀 شحن متابعين لكل المواقع</header>
+
+<div class="icons">
+  <a href="#"><i class="fab fa-facebook"></i></a>
+  <a href="#"><i class="fab fa-whatsapp"></i></a>
+  <a href="#"><i class="fab fa-telegram"></i></a>
+  <a href="#"><i class="fab fa-instagram"></i></a>
+  <a href="#"><i class="fab fa-twitter"></i></a>
+</div>
+
+<div class="card">
+  <h2>قسم الشحن</h2>
+  <p>قم بالتحويل على الرقم: <strong>01000000000</strong></p>
+  <input type="text" placeholder="أدخل اسمك">
+  <input type="number" placeholder="عدد المتابعين المطلوب">
+  <button>إرسال الطلب</button>
+</div>
+
+</body>
+</html>
